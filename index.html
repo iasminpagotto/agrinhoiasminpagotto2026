@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agrinho — Linha do Tempo Interativa</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>Agrinho — Agro Forte, Futuro Sustentável</h1>
+        <p class="lead">
+          Uma linha do tempo interativa sobre a evolução da agricultura e o
+          equilíbrio entre produção e consumo: do cultivo tradicional à
+          tecnologia de precisão e ao consumo consciente.
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <section class="timeline-section container" aria-labelledby="timeline-title">
+        <h2 id="timeline-title">Linha do Tempo: Evolução da Agricultura</h2>
+
+        <div class="timeline" id="timeline">
+          <!-- Evento 1: Agricultura Tradicional -->
+          <article class="timeline-item left phase-1" data-delay="0">
+            <div class="timeline-content" tabindex="0">
+              <!-- Ícone representativo (mão e planta) -->
+              <svg class="icon icon-phase" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#a66f3d" d="M12 2c1.1 0 2 .9 2 2v6h4v2h-4v6h-2v-6H8v-2h4V4c0-1.1.9-2 2-2z"></path>
+              </svg>
+              <span class="timeline-date">Fase 1 — Início</span>
+              <h3>Agricultura Tradicional</h3>
+              <p>
+                Cultivo voltado à subsistência, conhecimentos transmitidos de
+                geração em geração, uso responsável dos recursos locais e
+                práticas adaptadas ao ambiente.
+              </p>
+            </div>
+          </article>
+
+          <!-- Evento 2: Revolução Verde e Industrialização -->
+          <article class="timeline-item right phase-2" data-delay="120">
+            <div class="timeline-content" tabindex="0">
+              <!-- Ícone representativo (fábrica/mecanização) -->
+              <svg class="icon icon-phase" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#717a86" d="M3 13h2v6h14v-6h2v8H3v-8zm6-9h2v6H9V4zM5 4h2v6H5V4z"></path>
+              </svg>
+              <span class="timeline-date">Fase 2 — Revolução</span>
+              <h3>Revolução Verde e Industrialização</h3>
+              <p>
+                Aumento expressivo da produção por meio de mecanização,
+                fertilizantes e irrigação — ganhos de produtividade, porém
+                com impacto ambiental e uso intensivo de recursos.
+              </p>
+            </div>
+          </article>
+
+          <!-- Evento 3: O Futuro Sustentável -->
+          <article class="timeline-item left phase-3" data-delay="240">
+            <div class="timeline-content" tabindex="0">
+              <!-- Ícone representativo (tecnologia/leaf) -->
+              <svg class="icon icon-phase" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#17a05a" d="M12 2C8.13 2 5 5.13 5 9c0 3.87 5 9 7 11 2-2 7-7.13 7-11 0-3.87-3.13-7-7-7z"></path>
+              </svg>
+              <span class="timeline-date">Fase 3 — Futuro</span>
+              <h3>O Futuro Sustentável</h3>
+              <p>
+                Agro 4.0, agricultura de precisão, agroecologia e consumo
+                consciente trabalham juntos para otimizar produção e preservar
+                o planeta para as próximas gerações.
+              </p>
+            </div>
+          </article>
+
+          <!-- Evento 4: Consumo Consciente e Comunidades -->
+          <article class="timeline-item right phase-3" data-delay="360">
+            <div class="timeline-content" tabindex="0">
+              <!-- Ícone representativo (coração e casa) -->
+              <svg class="icon icon-phase" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#17a05a" d="M12 21s-6.716-4.35-9-7.05C-1.5 9.75 4.5 3 12 8c7.5-5 13.5 1.75 9 5.95C18.716 16.65 12 21 12 21z"></path>
+              </svg>
+              <span class="timeline-date">Fase 4 — Comunidades</span>
+              <h3>Consumo Consciente e Comunidades Sustentáveis</h3>
+              <p>
+                Fortalecimento de cadeias locais, educação sobre consumo
+                responsável e apoio a práticas que promovem equilíbrio entre
+                produção e bem-estar social.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Projeto para o concurso Agrinho — Tema: Equilíbrio entre consumo e produção.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
